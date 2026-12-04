@@ -10,10 +10,9 @@
 #include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/map_scripts.h"
-#include "constants/script_commands.h"
-#include "field_message_box.h"
-
-#include "dexnav.h"
+#include "ui_birch_case.h"
+#include "task.h"
+#include "field_weather.h"
 
 #define RAM_SCRIPT_MAGIC 51
 
@@ -591,158 +590,11 @@ void InitRamScript_NoObjectEvent(u8 *script, u16 scriptSize)
 #if FREE_MYSTERY_EVENT_BUFFERS == FALSE
     if (scriptSize > sizeof(gSaveBlock1Ptr->ramScript.data.script))
         scriptSize = sizeof(gSaveBlock1Ptr->ramScript.data.script);
-    InitRamScript(script, scriptSize, MAP_GROUP(MAP_UNDEFINED), MAP_NUM(MAP_UNDEFINED), NO_OBJECT);
-#endif //FREE_MYSTERY_EVENT_BUFFERS
+    InitRamScript(script, scriptSize, MAP_GROUP(UNDEFINED), MAP_NUM(UNDEFINED), NO_OBJECT);
 }
 
-bool8 LoadTrainerObjectScript(void)
+void StartNewPokeballCaseUI(void)
 {
-    sGlobalScriptContext.scriptPtr = gApproachingTrainers[gNoOfApproachingTrainers - 1].trainerScriptPtr;
-    return TRUE;
-}
-
-struct ScriptEffectContext {
-    u32 breakOn;
-    intptr_t breakTo[5];
-    const u8 *nextCmd;
-};
-
-struct ScriptEffectContext *gScriptEffectContext = NULL;
-
-static bool32 Script_IsEffectInstrumentedCommand(ScrCmdFunc func)
-{
-    // In ROM mirror 1.
-    return (((uintptr_t)func) & 0xE000000) == 0xA000000;
-}
-
-/* 'setjmp' and 'longjmp' cause link errors, so we use
- * '__builtin_setjmp' and '__builtin_longjmp' instead.
- * See https://gcc.gnu.org/onlinedocs/gcc/Nonlocal-Gotos.html */
-static bool32 RunScriptImmediatelyUntilEffect_InternalLoop(struct ScriptContext *ctx)
-{
-    if (__builtin_setjmp(gScriptEffectContext->breakTo) == 0)
-    {
-        while (TRUE)
-        {
-            u32 cmdCode;
-            ScrCmdFunc *func;
-
-            gScriptEffectContext->nextCmd = ctx->scriptPtr;
-
-            if (!ctx->scriptPtr)
-                return FALSE;
-
-            cmdCode = *ctx->scriptPtr;
-            ctx->scriptPtr++;
-            func = &ctx->cmdTable[cmdCode];
-
-            // Invalid script command.
-            if (func >= ctx->cmdTableEnd)
-                return TRUE;
-
-            if (!Script_IsEffectInstrumentedCommand(*func))
-                return TRUE;
-
-            // Command which waits for a frame.
-            if ((*func)(ctx))
-            {
-                gScriptEffectContext->nextCmd = ctx->scriptPtr;
-                return TRUE;
-            }
-        }
-    }
-    else
-    {
-        return TRUE;
-    }
-}
-
-void Script_GotoBreak_Internal(void)
-{
-    __builtin_longjmp(gScriptEffectContext->breakTo, 1);
-}
-
-bool32 RunScriptImmediatelyUntilEffect_Internal(u32 effects, const u8 *ptr, struct ScriptContext *ctx)
-{
-    bool32 result;
-    struct ScriptEffectContext seCtx;
-    seCtx.breakOn = effects & 0x7FFFFFFF;
-
-    if (ctx == NULL)
-        ctx = &sImmediateScriptContext;
-
-    InitScriptContext(ctx, gScriptCmdTable, gScriptCmdTableEnd);
-    if (effects & SCREFF_TRAINERBATTLE)
-        ctx->breakOnTrainerBattle = TRUE;
-    SetupBytecodeScript(ctx, ptr);
-
-    rng_value_t rngValue = gRngValue;
-    gScriptEffectContext = &seCtx;
-    result = RunScriptImmediatelyUntilEffect_InternalLoop(ctx);
-    gScriptEffectContext = NULL;
-    gRngValue = rngValue;
-
-    if (result)
-        ctx->scriptPtr = seCtx.nextCmd;
-
-    return result;
-}
-
-bool32 Script_HasNoEffect(const u8 *ptr)
-{
-    return !RunScriptImmediatelyUntilEffect(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE, ptr, NULL);
-}
-
-void Script_RequestEffects_Internal(u32 effects)
-{
-    if (gScriptEffectContext->breakOn & effects)
-        __builtin_longjmp(gScriptEffectContext->breakTo, 1);
-}
-
-void Script_RequestWriteVar_Internal(u32 varId)
-{
-    if (varId == 0)
-        return;
-
-    if ((!gMapHeader.writeSpecialVarIsEffect)
-     && (SPECIAL_VARS_START <= varId && varId <= SPECIAL_VARS_END))
-        return;
-    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
-}
-
-bool32 Script_MatchesCallNative(const u8 *script, void *funcPtr, bool32 requestEffects)
-{
-    if (script[0] != SCR_OP_CALLNATIVE)
-        return FALSE;
-    u32 callnativeFunc = (((((script[4] << 8) + script[3]) << 8) + script[2]) << 8) + script[1];
-    u32 targetFunc = (u32)funcPtr;
-    if (requestEffects)
-        targetFunc |= 0xA000000;
-    if (callnativeFunc == targetFunc)
-        return TRUE;
-    return FALSE;
-}
-
-bool32 Script_MatchesSpecial(const u8 *script, void *funcPtr)
-{
-    if (script[0] != SCR_OP_SPECIAL)
-        return FALSE;
-    typedef u16 (*SpecialFunc)(void);
-    extern const SpecialFunc gSpecials[];
-    SpecialFunc specialFunc = gSpecials[(script[2] << 8) + script[1]];
-    if ((u32)specialFunc == ((u32)funcPtr))
-        return TRUE;
-    return FALSE;
-}
-
-// FRLG
-void DisableMsgBoxWalkaway(void)
-{
-    // sMsgBoxWalkawayDisabled = TRUE;
-}
-
-void SetWalkingIntoSignVars(void)
-{
-    // gWalkAwayFromSignInhibitTimer = 6;
-    // sMsgBoxIsCancelable = TRUE;
+    FadeScreen(FADE_TO_BLACK, 0);
+    CreateTask(Task_OpenBirchCase, 0);
 }

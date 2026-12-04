@@ -48,15 +48,10 @@ struct WildPokemonHeader
 
 
 extern const struct WildPokemonHeader gWildMonHeaders[];
-extern const struct WildPokemonHeader gBattlePikeWildMonHeaders[];
-extern const struct WildPokemonHeader gBattlePyramidWildMonHeaders[];
-extern const struct WildPokemon gWildFeebas;
-extern bool8 gIsFishingEncounter;
-extern bool8 gIsSurfingEncounter;
-extern u8 gChainFishingDexNavStreak;
 
-u8 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area);
-bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior);
+void DisableWildEncounters(bool8 disabled);
+u8 PickWildMonNature(void);
+bool8 StandardWildEncounter(u16 currMetaTileBehavior, u16 previousMetaTileBehavior);
 bool8 SweetScentWildEncounter(void);
 bool8 DoesCurrentMapHaveFishingMons(void);
 void FishingWildEncounter(u8 rod);
