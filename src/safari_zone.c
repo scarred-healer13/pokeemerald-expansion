@@ -133,7 +133,6 @@ void GetPokeblockFeederInFront(void) {gSpecialVar_Result = -1;}
 void GetPokeblockFeederWithinRange(void) {gSpecialVar_Result = -1;}
 void SafariZoneActivatePokeblockFeeder(u8 pkblId) {}
 static void DecrementFeederStepCounters(void) {}
-static struct Pokeblock *SafariZoneGetActivePokeblock(void) {return NULL;}
 #else
 
 static void ClearPokeblockFeeder(u8 index)
@@ -193,7 +192,7 @@ void GetPokeblockFeederWithinRange(void)
     gSpecialVar_Result = -1;
 }
 
-static struct Pokeblock *SafariZoneGetActivePokeblock(void)
+struct Pokeblock *SafariZoneGetActivePokeblock(void)
 {
     GetPokeblockFeederWithinRange();
 
@@ -252,7 +251,7 @@ u32 GetPokeblockFeederNature(void)
     if (!RandomPercentage(RNG_POKEBLOCK_FEEDER_FORCE_NATURE, OW_POKEFEEDER_FORCE_NATURE_CHANCE))
         return NUM_NATURES;
 
-    safariPokeblock = SafariZoneGetActivePokeblock();
+    safariPokeblock = NULL;
     if (safariPokeblock == NULL)
         return NUM_NATURES;
 
