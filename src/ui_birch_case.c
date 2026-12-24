@@ -998,6 +998,35 @@ static void Task_BirchCaseMain(u8 taskId)
     }
 }
 
-
+switch (sStarterChoices[sBirchCaseDataPtr->handPosition].species)
+{
+case SPECIES_BULBASAUR:
+    VarSet(VAR_STARTER_MON, 0);
+    break;
+case SPECIES_SQUIRTLE:
+    VarSet(VAR_STARTER_MON, 1);
+    break;
+case SPECIES_CHARMANDER:
+    VarSet(VAR_STARTER_MON, 2);
+    break;
+case SPECIES_CHIKORITA:
+    VarSet(VAR_STARTER_MON, 3);
+    break;
+case SPECIES_CYNDAQUIL:
+    VarSet(VAR_STARTER_MON, 4);
+    break;
+case SPECIES_TOTODILE:
+    VarSet(VAR_STARTER_MON, 5);
+    break;
+case SPECIES_TREECKO:
+    VarSet(VAR_STARTER_MON, 6);
+    break;
+case SPECIES_MUDKIP:
+    VarSet(VAR_STARTER_MON, 7);
+    break;
+case SPECIES_TORCHIC:
+    VarSet(VAR_STARTER_MON, 8);
+    break;
+}
 
 

@@ -2360,7 +2360,7 @@
 #define FLAG_DEFEATED_LANCE           0
 #define FLAG_DEFEATED_CHAMP           0
 
-#define FLAG_0x82A                                                  0
+#define FLAG_BIRCH_CASE_STARTER                                     0
 #define FLAG_0x82B                                                  0
 #define FLAG_SYS_SET_TRAINER_CARD_PROFILE                           0
 #define FLAG_0x82E                                                  0
