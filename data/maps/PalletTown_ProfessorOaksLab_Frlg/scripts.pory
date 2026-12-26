@@ -1,4 +1,8 @@
-mapscripts PalletTown_ProfessorOaksLab_MapScripts{}
+mapscripts PalletTown_ProfessorOaksLab_Frlg_MapScripts {
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 0: PalletTown_ProfessorOaksLab_ChooseStarterScene
+    ]
+}
 
 script PalletTown_ProfessorOaksLab_EventScript_Rival{
     lock
@@ -73,6 +77,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Eevee{
 script PalletTown_ProfessorOaksLab_ChooseStarterScene {
     lockall
     textcolor(NPC_TEXT_COLOR_MALE)
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1)
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         walk_up * 6
     ))
@@ -136,7 +141,7 @@ script PalletTown_ProfessorOaksLab_EventScript_BirchCase{
     }
     else
     {
-        callnative StartNewPokeballCaseUI
+        callnative(StartNewPokeballCaseUI)
         waitstate
         setflag(FLAG_SYS_POKEMON_GET)
     }
@@ -146,7 +151,7 @@ script PalletTown_ProfessorOaksLab_EventScript_BirchCase{
 script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
     lockall
     textcolor(NPC_TEXT_COLOR_MALE)
-    applymovement(LOCALID_RIVAL, moves(
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_down
         walk_right * 3
     ))
@@ -155,7 +160,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
         walk_right
         face_left
     ))
-    applymovement(LOCALID_RIVAL, moves(
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_right
         face_up
     ))
@@ -167,38 +172,35 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
         case 0:
         case 3:
         case 6:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalCharmander
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalCharmander)
         case 1:
         case 4:
         case 7:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur)
         case 2:
         case 5:
         case 8:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle)
     }
     releaseall
     end
 }
 
-script PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander{
+script PalletTown_ProfessorOaksLab_EventScript_RivalCharmander{
     lock
     msgbox(format("{RIVAL} obtained a Charmander!"))
     release
     end
 }
 
-script PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur{
+script PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur{
     lock
     msgbox(format("{RIVAL} obtained a Bulbasaur!"))
     release
     end
 }
 
-script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
+script PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle{
     lock
     msgbox(format("{RIVAL} obtained a Squirtle!"))
     release
@@ -208,28 +210,28 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
     lock
     textcolor(NPC_TEXT_COLOR_MALE)
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         face_down
     ))
-    applymovement (LOCALID_PLAYER, moves(
+    applymovement(LOCALID_PLAYER, moves(
         face_up
     ))
     waitmovement(0)
-    msgbox(format("{RIVAL}: Hey! Where are you going?!\p
-                    I need to test my new Pokemon!\p"))
+    msgbox(format("{RIVAL}: Hey! Where are you going?!\p"
+                    "I need to test my new Pokemon!\p"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_down
     ))
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
-        move_left * 2
-        move_down * 2
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_left * 2
+        walk_down * 2
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))
@@ -239,18 +241,15 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
         case 0:
         case 3:
         case 6:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander)
         case 1:
         case 4:
         case 7:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur)
         case 2:
         case 5:
         case 8:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle)
     }
     release
 }
@@ -259,28 +258,28 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
     lock
     textcolor(NPC_TEXT_COLOR_MALE)
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         face_down
     ))
-    applymovement (LOCALID_PLAYER, moves(
+    applymovement(LOCALID_PLAYER, moves(
         face_up
     ))
     waitmovement(0)
-    msgbox(format("{RIVAL}: Hey! Where are you going?!\p
-                    I need to test my new Pokemon!\p"))
+    msgbox(format("{RIVAL}: Hey! Where are you going?!\p"
+                    "I need to test my new Pokemon!\p"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_down
     ))
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
-        move_left * 3
-        move_down * 2
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_left * 3
+        walk_down * 2
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))
@@ -290,18 +289,15 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
         case 0:
         case 3:
         case 6:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander)
         case 1:
         case 4:
         case 7:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur)
         case 2:
         case 5:
         case 8:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle)
     }
     release
 }
@@ -309,28 +305,28 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
     lock
     textcolor(NPC_TEXT_COLOR_MALE)
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         face_down
     ))
-    applymovement (LOCALID_PLAYER, moves(
+    applymovement(LOCALID_PLAYER, moves(
         face_up
     ))
     waitmovement(0)
-    msgbox(format("{RIVAL}: Hey! Where are you going?!\p
-                    I need to test my new Pokemon!\p"))
+    msgbox(format("{RIVAL}: Hey! Where are you going?!\p"
+                    "I need to test my new Pokemon!\p"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement (LOCALID_OAKS_LAB_PROF_OAK, moves(
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_down
     ))
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
-    applymovement (LOCALID_OAKS_LAB_RIVAL, moves(
-        move_left * 4
-        move_down * 2
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_left * 4
+        walk_down * 2
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))
@@ -340,64 +336,61 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
         case 0:
         case 3:
         case 6:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander)
         case 1:
         case 4:
         case 7:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur)
         case 2:
         case 5:
         case 8:
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
-            break;
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle)
     }
     release
 }
 
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander{
     setflag(FLAG_NO_WHITEOUT)
-    trainerbattle_no_intro, TRAINER_RIVAL_OAKS_LAB_CHARMANDER
+    trainerbattle_no_intro(TRAINER_RIVAL_OAKS_LAB_CHARMANDER, lose_text(format("{RIVAL}: NO! You weren't supposed to win!")))
     clearflag(FLAG_NO_WHITEOUT)
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto PalletTown_ProfessorOaksLab_Text_RivalDefeat
+            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
         }
     else
         {
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory)
         }
 }
 
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur{
     setflag(FLAG_NO_WHITEOUT)
-    trainerbattle_no_intro, TRAINER_RIVAL_OAKS_LAB_BULBASAUR
+    trainerbattle_no_intro(TRAINER_RIVAL_OAKS_LAB_BULBASAUR, lose_text(format("{RIVAL}: NO! You weren't supposed to win!")))
     clearflag(FLAG_NO_WHITEOUT)
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto PalletTown_ProfessorOaksLab_Text_RivalDefeat
+            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
         }
     else
         {
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory)
         }
 }
 
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
     setflag(FLAG_NO_WHITEOUT)
-    trainerbattle_no_intro, TRAINER_RIVAL_OAKS_LAB_SQUIRTLE
+    trainerbattle_no_intro(TRAINER_RIVAL_OAKS_LAB_SQUIRTLE, lose_text(format("{RIVAL}: NO! You weren't supposed to win!")))
     clearflag(FLAG_NO_WHITEOUT)
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto PalletTown_ProfessorOaksLab_Text_RivalDefeat
+            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
         }
     else
         {
-            goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory)
         }
 }
 
