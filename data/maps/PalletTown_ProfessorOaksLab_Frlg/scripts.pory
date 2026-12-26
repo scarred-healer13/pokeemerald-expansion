@@ -1,3 +1,20 @@
+mapscripts PalletTown_ProfessorOaksLab_MapScripts{}
+
+script PalletTown_ProfessorOaksLab_EventScript_Rival{
+    lock
+    msgbox(format("Oh, it's just you.\p"
+                "I don't know where my\n"
+                "grandpa is.\p"
+                "If you used your eyes, you\n"
+                "can see he's clearly not here.\p"
+                "So hurry up and find him.\n"
+                "I won't wait forever.\p"
+                "Huh? Why don't I look?\p"
+                "I'm not his caretaker!"))
+    release
+    end
+}
+
 script PalletTown_ProfessorOaksLab_EventScript_Aide1{
     lock
     msgbox(format("Well hi there {PLAYER}!\p"
