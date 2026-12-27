@@ -464,6 +464,10 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalDefeat{
     end
 }
 
+text Text_RivalVictory {
+    "{RIVAL}: NO! You weren't supposed to win!"
+}
+
 script PalletTown_ProfessorOaksLab_OakPokedex{
     lockall
     msgbox(format("Oak: BOTH OF YOU, GET\n"
@@ -617,5 +621,13 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
                 "It would be a nice gesture after all."))
     closemessage
     releaseall
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_ProfOak{
+    lock
+    msgbox(format("Oak: Temperorary lines."))
+    closemessage
+    release
     end
 }
