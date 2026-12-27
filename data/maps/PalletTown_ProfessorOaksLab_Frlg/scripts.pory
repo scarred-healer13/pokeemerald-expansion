@@ -395,24 +395,163 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
 }
 
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory{
-
+    lock
+    msgbox(format({RIVAL}: "Hah! I knew I would beat you!\p"
+                    "This Pokemon was the perfect choice!"))
+    closemessage
+    release
+    end
 }
 
 script PalletTown_ProfessorOaksLab_Text_RivalDefeat{
-
+    lock
+    msgbox(format({RIVAL}: "That's not fair!\p"
+                    "You obviously chose the better Pok-\n"
+                    "emon, you cheater!"))
+    closemessage
+    release
+    end
 }
 
 script PalletTown_ProfessorOaksLab_OakPokedex{
     lockall
     msgbox(format("Oak: BOTH OF YOU, GET\n"
-                "OVER HERE, NOW!!!"))
+                "OVER HERE, NOW!"))
     closemessage
-}
-
-script PalletTown_ProfessorOaksLab_EventScript_RivalLeaves{
-
-}
-
-script PalletTown_ProfessorOaksLab_EventScript_OakTalkToTown{
-
+    playse(SE_PIN)
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        face_up
+        emote_exclamation_mark
+    ))
+    playse(SE_PIN)
+    applymovement(LOCALID_PLAYER, moves(
+        face_up
+        emote_exclamation_mark
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_up * 3
+        walk_left
+        face_up
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_PLAYER, moves(
+        walk_up * 4
+    ))
+    waitmovement(0)
+    msgbox(format("Oak: That was incredibly\n"
+                "immature of you, {RIVAL}.\p"
+                "There is always a time and\n"
+                "place for a battle.\p"
+                "I worked hard to sign you\n"
+                "up as a trainer, please\l"
+                "don't make me regret it."))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        face_left
+    ))
+    waitmovement(0)
+    delay(30)
+    msgbox(format("Oak: Do you understand, {RIVAL}?"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        face_up
+    ))
+    waitmovement(0)
+    msgbox(format("{RIVAL}: Crystal clear, gramps."))
+    closemessage
+    msgbox(format("Oak: Good!\p"
+                "Now, before I was interrupted...\p"
+                "Wait, what was I going to do?\p"
+                "...Oh yes!"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        walk_up
+        walk_left
+        face_up
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        walk_left
+        face_up
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        walk_right * 2
+        walk_down
+    ))
+    waitmovement(0)
+    msgbox(format("Oak: Here, {PLAYER}, a Pokedex and Pokeballs!"))
+    closemessage
+    setflag(FLAG_SYS_POKEDEX_GET)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        walk_left
+        face_down
+    ))
+    waitmovement(0)
+    msgbox(format("Oak: And for you too, {RIVAL}!"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        walk_right
+        face_down
+    ))
+    waitmovement(0)
+    msgbox(format("Oak: Now, since you both signed up\n"
+                "for the Gym challenge, your first\l"
+                "gym shall be in Pewter City.\p"
+                "It's a straightforward path;\p"
+                "just head north past Viridian\n"
+                "and the forest and you'll be\l"
+                "at the city."))
+    closemessage
+    delay(30)
+    msgbox(format("Oak: Kids, your journey will not\n"
+                "be easy.\p"
+                "But keep your determination,\n"
+                "and always treat your Poke-"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_in_place_up * 2
+    ))
+    waitmovement(0)
+    msgbox(format("{RIVAL}: Yeah, yeah, save the\n"
+                "mushy stuff, gramps!\p"
+                "I'll prove that I'm the\n"
+                "strongest trainer in Kanto!\p"
+                "No, in all of Tohjo!"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        face_right
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_PLAYER, moves(
+        face_left
+    ))
+    waitmovement(0)
+    msgbox(format("{RIVAL}: Watch, {PLAYER}, I'll always be\n"
+                "one step ahead of you!\p"
+                "Next time we meet, victory will be a\n"
+                "guarantee! Just watch!"))
+    closemessage
+    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+        walk_down * 6
+    ))
+    applymovement(LOCALID_PLAYER, moves(
+        face_down
+    ))
+    waitmovement(0)
+    setflag(FLAG_HIDE_RIVAL_IN_LAB)
+    delay(30)
+    applymovement(LOCALID_PLAYER, moves(
+        face_up
+    ))
+    waitmovement(0)
+    msgbox(format("Oak: Ugh, that boy...\p"
+                "Well, {PLAYER}, I wish you luck!\p"
+                "Oh yes, you might want to talk to\n"
+                "everyone in town before leaving.\p"
+                "It would be a nice gesture after all."))
+    closemessage
+    releaseall
+    end
 }
