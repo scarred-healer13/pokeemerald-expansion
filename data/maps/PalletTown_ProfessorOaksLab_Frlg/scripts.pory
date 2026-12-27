@@ -74,6 +74,44 @@ script PalletTown_ProfessorOaksLab_EventScript_Eevee{
     end
 }
 
+script PalletTown_ProfessorOaksLab_EventScript_Computer{
+    lock
+    msgbox(format("It's a computer filled with various\n"
+                "documents about Pokemon research.\p"
+                "Better leave it alone."))
+    release
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_Pokedex{
+    lock
+    msgbox(format("It's a pair of high tech Pokedexes!\p"
+                "You should wait until the Professor\n"
+                "comes back to get one."))
+    release
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_LeftSign{
+    lock
+    msgbox(format("The Tohjo Annual Gym Challenge.\p"
+                "Sponsered by Professor Samuel Oak,\n"
+                "Professor Benjamin Elm, and Gym\l"
+                "Leader Giovanni."))
+    release
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_RightSign{
+    lock
+    msgbox(format("Watch for Team Rocket!\p"
+                "Report any suspicious activity\n"
+                "to your local ranger guild or\l"
+                "authority figure, like Gym Leader."))
+    release
+    end
+}
+
 script PalletTown_ProfessorOaksLab_ChooseStarterScene {
     lockall
     textcolor(NPC_TEXT_COLOR_MALE)
@@ -126,8 +164,21 @@ script PalletTown_ProfessorOaksLab_ChooseStarterScene {
     msgbox(format("OAK: Be patient, {RIVAL}.\p"
                   "{PLAYER} has waited as long as\n"
                   "you have. Have some generosity."))
-    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 2)
     releaseall
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger{
+    lock
+    textcolor(NPC_TEXT_COLOR_MALE)
+    msgbox(format("Oak: Wait, {PLAYER}, don't leave yet!\p"
+                "You still need to pick your Pokemon!"))
+    closemessage
+    applymovement(LOCALID_PLAYER, moves(
+        walk_up
+    ))
+    waitmovement(0)
+    release
     end
 }
 
@@ -356,7 +407,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander{
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalDefeat)
         }
     else
         {
@@ -371,7 +422,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur{
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalDefeat)
         }
     else
         {
@@ -386,7 +437,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
     special(HealPlayerParty)
     if (var(VAR_RESULT) == B_OUTCOME_WON)
         {
-            goto(PalletTown_ProfessorOaksLab_Text_RivalDefeat)
+            goto(PalletTown_ProfessorOaksLab_EventScript_RivalDefeat)
         }
     else
         {
@@ -396,16 +447,16 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle{
 
 script PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory{
     lock
-    msgbox(format({RIVAL}: "Hah! I knew I would beat you!\p"
+    msgbox(format("{RIVAL}: Hah! I knew I would beat you!\p"
                     "This Pokemon was the perfect choice!"))
     closemessage
     release
     end
 }
 
-script PalletTown_ProfessorOaksLab_Text_RivalDefeat{
+script PalletTown_ProfessorOaksLab_EventScript_RivalDefeat{
     lock
-    msgbox(format({RIVAL}: "That's not fair!\p"
+    msgbox(format("{RIVAL}: That's not fair!\p"
                     "You obviously chose the better Pok-\n"
                     "emon, you cheater!"))
     closemessage
@@ -483,7 +534,20 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
     waitmovement(0)
     msgbox(format("Oak: Here, {PLAYER}, a Pokedex and Pokeballs!"))
     closemessage
+    msgbox(format("{PLAYER} obtained a Pokedex!"))
+    closemessage
     setflag(FLAG_SYS_POKEDEX_GET)
+    if (flag(FLAG_GOT_POKEBALLS_FROM_OAK)) {
+        msgbox("{PLAYER} obtained Poke Balls!", MSGBOX_DEFAULT)
+    } else {
+        msgbox("{PLAYER} obtained Poke Balls!", MSGBOX_DEFAULT)
+        giveitem(ITEM_POKE_BALL, 10)
+        if (var(VAR_RESULT) == FALSE) {
+            msgbox("Oh, your Bag is full!", MSGBOX_DEFAULT)
+        } else {
+            setflag(FLAG_GOT_POKEBALLS_FROM_OAK)
+        }
+    }
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         walk_left
         face_down
