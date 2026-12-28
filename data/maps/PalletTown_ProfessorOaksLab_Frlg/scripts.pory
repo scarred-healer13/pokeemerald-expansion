@@ -1,7 +1,18 @@
 mapscripts PalletTown_ProfessorOaksLab_Frlg_MapScripts {
     MAP_SCRIPT_ON_FRAME_TABLE [
-        VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 0: PalletTown_ProfessorOaksLab_ChooseStarterScene
+        VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1: PalletTown_ProfessorOaksLab_ChooseStarterScene
     ]
+    MAP_SCRIPT_ON_TRANSITION:
+    PalletTown_ProfessorOaksLab_OnTransition
+}
+
+script PalletTown_ProfessorOaksLab_OnTransition {
+    if (var(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB) == 1)
+    {
+        setobjectxyperm (LOCALID_OAKS_LAB_PROF_OAK, 6, 11)
+        setobjectmovementtype (LOCALID_OAKS_LAB_PROF_OAK, MOVEMENT_TYPE_FACE_UP)
+        savebgm (MUS_RG_OAK)
+    }
 }
 
 script PalletTown_ProfessorOaksLab_EventScript_Rival{
@@ -115,7 +126,6 @@ script PalletTown_ProfessorOaksLab_EventScript_RightSign{
 script PalletTown_ProfessorOaksLab_ChooseStarterScene {
     lockall
     textcolor(NPC_TEXT_COLOR_MALE)
-    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1)
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         walk_up * 6
     ))
