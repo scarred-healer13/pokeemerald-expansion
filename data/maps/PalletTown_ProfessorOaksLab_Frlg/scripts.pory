@@ -95,7 +95,9 @@ script PalletTown_ProfessorOaksLab_EventScript_Aide3{
 script PalletTown_ProfessorOaksLab_EventScript_Eevee{
     lock
     faceplayer
+	playmoncry(SPECIES_EEVEE, CRY_MODE_NORMAL)
     msgbox(format("Eevee: Vii vi viiii!"))
+	waitmoncry
     release
     end
 }

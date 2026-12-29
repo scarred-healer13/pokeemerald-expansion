@@ -89,962 +89,966 @@ PalletTown_ProfessorOaksLab_EventScript_Eevee::
 # 97 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	faceplayer
 # 98 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_Eevee_Text_0
+	playmoncry SPECIES_EEVEE, CRY_MODE_NORMAL
 # 99 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_Eevee_Text_0
+# 100 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmoncry
+# 101 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_Computer::
-# 104 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 106 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 105 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 107 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_Computer_Text_0
-# 108 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 110 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_Pokedex::
-# 113 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 115 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 114 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 116 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_Pokedex_Text_0
-# 117 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 119 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_LeftSign::
-# 122 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 124 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 123 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 125 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_LeftSign_Text_0
-# 127 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 129 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_RightSign::
-# 132 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 134 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 133 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 135 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_RightSign_Text_0
-# 137 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 139 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCase::
-# 142 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 144 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 143 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 145 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	compare VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 2
 	goto_if_eq PalletTown_ProfessorOaksLab_EventScript_BirchCase_2
-# 149 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 151 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 150 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 152 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_BirchCase_Text_0
 PalletTown_ProfessorOaksLab_EventScript_BirchCase_1:
-# 154 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 156 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCase_2:
-# 145 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 147 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter
 	goto PalletTown_ProfessorOaksLab_EventScript_BirchCase_1
 
 
 PalletTown_ProfessorOaksLab_ChooseStarterScene::
-# 159 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lockall
-# 160 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 161 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lockall
+# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 163 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_0
-# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 165 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	removeobject LOCALID_OAKS_LAB_PROF_OAK
 # 166 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setobjectxyperm LOCALID_OAKS_LAB_PROF_OAK, 6, 3
-# 167 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setobjectmovementtype LOCALID_OAKS_LAB_PROF_OAK, MOVEMENT_TYPE_FACE_DOWN
-# 168 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	clearflag FLAG_HIDE_OAK_IN_HIS_LAB
-# 169 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_1
-# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 173 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, Common_Movement_WalkInPlaceFasterUp
+# 167 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	removeobject LOCALID_OAKS_LAB_PROF_OAK
+# 168 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setobjectxyperm LOCALID_OAKS_LAB_PROF_OAK, 6, 3
+# 169 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setobjectmovementtype LOCALID_OAKS_LAB_PROF_OAK, MOVEMENT_TYPE_FACE_DOWN
+# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	clearflag FLAG_HIDE_OAK_IN_HIS_LAB
+# 171 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_1
 # 174 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
 # 175 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	clearflag FLAG_DONT_TRANSITION_MUSIC
+	applymovement LOCALID_OAKS_LAB_RIVAL, Common_Movement_WalkInPlaceFasterUp
 # 176 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	savebgm MUS_DUMMY
-# 177 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	fadedefaultbgm
-# 178 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_0
-# 180 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 181 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	delay 60
-# 182 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_1
-# 198 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 199 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	delay 30
-# 200 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_2
-# 203 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 204 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_2
+# 177 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	clearflag FLAG_DONT_TRANSITION_MUSIC
+# 178 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	savebgm MUS_DUMMY
+# 179 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	fadedefaultbgm
+# 180 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_0
+# 182 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 183 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	delay 60
+# 184 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_1
+# 200 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 201 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	delay 30
+# 202 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_2
+# 205 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
 # 206 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_2
+# 208 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_3
-# 209 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 211 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 2
-# 210 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 212 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	releaseall
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger::
-# 215 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 216 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 217 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger_Text_0
+	lock
+# 218 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
 # 219 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger_Text_0
+# 221 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 220 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 222 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger_Movement_0
-# 223 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 225 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 224 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 226 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter::
-# 229 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 231 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto_if_set FLAG_SYS_POKEMON_GET, PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_2
-# 238 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	callnative StartNewPokeballCaseUI
-# 239 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitstate
 # 240 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_SYS_POKEMON_GET
+	callnative StartNewPokeballCaseUI
 # 241 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitstate
+# 242 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setflag FLAG_SYS_POKEMON_GET
+# 243 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter
 PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_1:
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_2:
-# 231 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 233 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_Text_0
-# 234 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 236 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
 	goto PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter::
-# 247 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lockall
-# 248 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 249 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lockall
+# 250 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 251 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_0
-# 253 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 255 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 254 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 256 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_1
-# 258 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 260 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_2
-# 262 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 264 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 263 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Text_0
 # 265 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Text_0
+# 267 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3
-# 266 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	switch VAR_STARTER_MON
 # 268 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
-# 269 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
+	switch VAR_STARTER_MON
 # 270 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
+	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
+# 271 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
 # 272 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
-# 273 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
+	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
 # 274 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
+	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
+# 275 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
 # 276 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
-# 277 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
+	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
 # 278 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
+# 279 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
+# 280 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 8, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1:
-# 281 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 283 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	releaseall
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3:
-# 271 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 273 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalCharmander
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4:
-# 275 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 277 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5:
-# 279 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 281 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalCharmander::
-# 286 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 287 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalCharmander_Text_0
 # 288 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 289 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalCharmander_Text_0
+# 290 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur::
-# 293 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 294 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur_Text_0
 # 295 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 296 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur_Text_0
+# 297 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle::
-# 300 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 301 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle_Text_0
 # 302 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 303 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle_Text_0
+# 304 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight::
-# 307 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 308 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 309 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 310 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 311 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 312 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 314 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
-# 315 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 317 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 316 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
 # 318 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
+# 320 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 319 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 321 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2
-# 322 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 324 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 323 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
 # 325 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
+# 327 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 326 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 328 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_3
-# 330 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 332 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 331 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 333 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 334 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 335 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
 # 336 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 337 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	switch VAR_STARTER_MON
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
+# 338 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
 # 339 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
-# 340 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
+	switch VAR_STARTER_MON
 # 341 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
+	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
+# 342 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
 # 343 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
-# 344 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
+	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3
 # 345 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
+	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
+# 346 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
 # 347 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5
-# 348 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5
+	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4
 # 349 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5
+# 350 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5
+# 351 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 8, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_1:
-# 352 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 354 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_3:
-# 342 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 344 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_4:
-# 346 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 348 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_5:
-# 350 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 352 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid::
-# 357 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 358 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 359 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 360 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 361 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 362 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 364 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
-# 365 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 367 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 366 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
 # 368 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
+# 370 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 369 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 371 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2
-# 372 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 374 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 373 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
 # 375 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
+# 377 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 376 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 378 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_3
-# 380 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 382 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 381 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 383 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 384 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 385 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
 # 386 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 387 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	switch VAR_STARTER_MON
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
+# 388 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
 # 389 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
-# 390 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
+	switch VAR_STARTER_MON
 # 391 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
+	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
+# 392 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
 # 393 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
-# 394 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
+	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3
 # 395 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
+	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
+# 396 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
 # 397 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5
-# 398 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5
+	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4
 # 399 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5
+# 400 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5
+# 401 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 8, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_1:
-# 402 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 404 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_3:
-# 392 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 394 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_4:
-# 396 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 398 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_5:
-# 400 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 402 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft::
-# 406 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 407 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
 # 408 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	lock
+# 409 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 410 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 411 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 413 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
-# 414 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 416 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 415 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
 # 417 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0
+# 419 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 418 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 420 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2
-# 421 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 423 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 422 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
 # 424 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1
+# 426 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 425 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 427 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_3
-# 429 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 431 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 430 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 432 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 433 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 434 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
 # 435 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 436 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	switch VAR_STARTER_MON
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2
+# 437 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
 # 438 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
-# 439 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
+	switch VAR_STARTER_MON
 # 440 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
+	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
+# 441 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
 # 442 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
-# 443 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
+	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3
 # 444 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
+	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
+# 445 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
 # 446 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5
-# 447 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5
+	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4
 # 448 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5
+# 449 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5
+# 450 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 8, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_1:
-# 451 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 453 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_3:
-# 441 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 443 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_4:
-# 445 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 447 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_5:
-# 449 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 451 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander::
-# 455 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_NO_WHITEOUT
-# 456 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_CHARMANDER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 457 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	clearflag FLAG_NO_WHITEOUT
+	setflag FLAG_NO_WHITEOUT
 # 458 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	special HealPlayerParty
+	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_CHARMANDER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 459 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	clearflag FLAG_NO_WHITEOUT
+# 460 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	special HealPlayerParty
+# 461 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_1
-# 465 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 467 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_1:
-# 461 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 463 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalDefeat
 	return
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur::
-# 470 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_NO_WHITEOUT
-# 471 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_BULBASAUR, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 472 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	clearflag FLAG_NO_WHITEOUT
+	setflag FLAG_NO_WHITEOUT
 # 473 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	special HealPlayerParty
+	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_BULBASAUR, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 474 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	clearflag FLAG_NO_WHITEOUT
+# 475 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	special HealPlayerParty
+# 476 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur_1
-# 480 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 482 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleBulbasaur_1:
-# 476 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 478 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalDefeat
 	return
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle::
-# 485 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_NO_WHITEOUT
-# 486 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_SQUIRTLE, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 487 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	clearflag FLAG_NO_WHITEOUT
+	setflag FLAG_NO_WHITEOUT
 # 488 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	special HealPlayerParty
+	trainerbattle_no_intro TRAINER_RIVAL_OAKS_LAB_SQUIRTLE, PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0
 # 489 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	clearflag FLAG_NO_WHITEOUT
+# 490 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	special HealPlayerParty
+# 491 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle_1
-# 495 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 497 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory
 	return
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleSquirtle_1:
-# 491 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 493 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalDefeat
 	return
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory::
-# 500 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 502 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 501 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory_Text_0
 # 503 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 504 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4
+	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory_Text_0
 # 505 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 506 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4
+# 507 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_OakPokedex
 	end
 
 
 PalletTown_ProfessorOaksLab_EventScript_RivalDefeat::
-# 510 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 512 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lock
-# 511 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 513 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalDefeat_Text_0
-# 514 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 515 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4
 # 516 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 517 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4
+# 518 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_OakPokedex
 	end
 
 
 PalletTown_ProfessorOaksLab_OakPokedex::
-# 525 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 527 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	lockall
-# 526 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_0
 # 528 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 529 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	playse SE_PIN
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_0
 # 530 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_0
-# 534 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 531 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	playse SE_PIN
-# 535 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 532 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_0
+# 536 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	playse SE_PIN
+# 537 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_OakPokedex_Movement_0
-# 539 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 541 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 540 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 542 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_1
-# 545 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 547 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 546 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 548 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_OakPokedex_Movement_2
-# 549 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 551 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 550 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 552 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_1
-# 557 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 559 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 558 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 560 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_3
-# 561 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 562 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	delay 30
 # 563 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_2
+	waitmovement 0
 # 564 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	delay 30
 # 565 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_2
+# 566 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 567 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
-# 568 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 569 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_3
 # 570 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 571 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_3
+# 572 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 573 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_4
-# 575 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 577 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 576 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 578 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_OakPokedex_Movement_4
-# 581 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 583 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 582 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 584 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_OakPokedex_Movement_5
-# 586 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 588 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 587 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 589 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_OakPokedex_Movement_6
-# 591 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 592 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_5
 # 593 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 594 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_6
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_5
 # 595 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
 # 596 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_SYS_POKEDEX_GET
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_6
 # 597 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 598 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setflag FLAG_SYS_POKEDEX_GET
+# 599 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto_if_set FLAG_GOT_POKEBALLS_FROM_OAK, PalletTown_ProfessorOaksLab_OakPokedex_2
-# 600 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_7, MSGBOX_DEFAULT
-# 601 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	giveitem ITEM_POKE_BALL, 10
 # 602 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_7, MSGBOX_DEFAULT
+# 603 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	giveitem ITEM_POKE_BALL, 10
+# 604 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq PalletTown_ProfessorOaksLab_OakPokedex_5
-# 605 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 607 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	setflag FLAG_GOT_POKEBALLS_FROM_OAK
 PalletTown_ProfessorOaksLab_OakPokedex_1:
-# 608 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 610 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_OakPokedex_Movement_7
-# 612 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 613 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_9
 # 614 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	waitmovement 0
 # 615 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_9
+# 616 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 617 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_OakPokedex_Movement_8
-# 619 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 621 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	waitmovement 0
-# 620 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 622 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_10
-# 627 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 628 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	delay 30
 # 629 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_11
-# 633 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 634 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_2
-# 637 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 638 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_12
-# 643 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 644 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2
-# 647 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 648 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_OakPokedex_Movement_3
-# 651 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 652 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_13
-# 656 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
-# 657 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_9
-# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
-# 663 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 664 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setflag FLAG_HIDE_RIVAL_IN_LAB
-# 665 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 630 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	delay 30
-# 666 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
-# 669 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	waitmovement 0
-# 670 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_14
-# 675 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 631 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_11
+# 635 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	closemessage
-# 676 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 636 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_2
+# 639 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
+# 640 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_12
+# 645 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 646 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2
+# 649 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
+# 650 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_OakPokedex_Movement_3
+# 653 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
+# 654 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_13
+# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 659 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_OAKS_LAB_RIVAL, PalletTown_ProfessorOaksLab_OakPokedex_Movement_9
+# 662 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0
+# 665 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
+# 666 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setflag FLAG_HIDE_RIVAL_IN_LAB
+# 667 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	delay 30
+# 668 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1
+# 671 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	waitmovement 0
+# 672 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_14
+# 677 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 678 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	releaseall
 	end
 
 PalletTown_ProfessorOaksLab_OakPokedex_2:
-# 598 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 600 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_7, MSGBOX_DEFAULT
 	goto PalletTown_ProfessorOaksLab_OakPokedex_1
 
 PalletTown_ProfessorOaksLab_OakPokedex_5:
-# 603 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 605 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_OakPokedex_Text_8, MSGBOX_DEFAULT
 	goto PalletTown_ProfessorOaksLab_OakPokedex_1
 
 
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
-# 681 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	lock
-# 682 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	faceplayer
 # 683 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	msgbox PalletTown_ProfessorOaksLab_EventScript_ProfOak_Text_0
+	lock
 # 684 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	closemessage
+	faceplayer
 # 685 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	msgbox PalletTown_ProfessorOaksLab_EventScript_ProfOak_Text_0
+# 686 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	closemessage
+# 687 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	release
 	end
 
 
-# 161 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 163 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_0:
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 162 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 164 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
 	step_end
 
-# 169 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 171 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_1:
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 170 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 172 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
 	step_end
 
-# 200 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 202 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Movement_2:
-# 201 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 203 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_in_place_up
-# 201 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 203 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 220 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 222 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger_Movement_0:
-# 221 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 223 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
 	step_end
 
-# 249 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 251 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_0:
-# 250 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 252 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 251 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 253 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_right
-# 251 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 253 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_right
-# 251 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 253 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_right
 	step_end
 
-# 254 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_1:
-# 255 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_right
 # 256 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_1:
+# 257 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_right
+# 258 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_left
 	step_end
 
-# 258 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_2:
-# 259 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_right
 # 260 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Movement_2:
+# 261 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_right
+# 262 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
 
-# 309 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 311 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_0:
-# 310 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 312 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_down
 	step_end
 
-# 312 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 314 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_1:
-# 313 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 315 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
 
-# 319 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 321 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_2:
-# 320 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 322 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_right
 	step_end
 
-# 326 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 328 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Movement_3:
-# 327 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 329 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_left
-# 327 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 329 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_left
-# 328 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 330 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 328 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 330 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
 	step_end
 
-# 530 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_0:
-# 531 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	face_up
 # 532 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_0:
+# 533 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	face_up
+# 534 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 540 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_1:
-# 541 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
-# 541 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
-# 541 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
 # 542 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_left
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_1:
 # 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_up
+# 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_up
+# 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_up
+# 544 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_left
+# 545 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
 
-# 546 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 548 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_OakPokedex_Movement_2:
-# 547 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 549 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 547 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 549 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 547 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 549 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
-# 547 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 549 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
 	step_end
 
-# 558 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 560 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_OakPokedex_Movement_3:
-# 559 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 561 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_left
 	step_end
 
-# 576 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_4:
-# 577 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
 # 578 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_left
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_4:
 # 579 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_up
+# 580 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_left
+# 581 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
 
-# 582 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_5:
-# 583 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_left
 # 584 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_5:
+# 585 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_left
+# 586 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
 
-# 587 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_6:
-# 588 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_right
-# 588 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_right
 # 589 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_down
-	step_end
-
-# 608 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_7:
-# 609 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_left
-# 610 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	face_down
-	step_end
-
-# 615 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-PalletTown_ProfessorOaksLab_OakPokedex_Movement_8:
-# 616 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_6:
+# 590 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_right
-# 617 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 590 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_right
+# 591 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_down
+	step_end
+
+# 610 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_7:
+# 611 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_left
+# 612 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_down
 	step_end
 
-# 657 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 617 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+PalletTown_ProfessorOaksLab_OakPokedex_Movement_8:
+# 618 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_right
+# 619 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	face_down
+	step_end
+
+# 659 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_OakPokedex_Movement_9:
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
-# 658 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 660 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_down
 	step_end
 
@@ -1107,48 +1111,48 @@ PalletTown_ProfessorOaksLab_EventScript_Aide3_Text_0:
 	.string "have changed!$"
 
 PalletTown_ProfessorOaksLab_EventScript_Eevee_Text_0:
-# 98 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 99 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Eevee: Vii vi viiii!$"
 
 PalletTown_ProfessorOaksLab_EventScript_Computer_Text_0:
-# 105 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 107 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "It's a computer filled with various\n"
 	.string "documents about Pokemon research.\p"
 	.string "Better leave it alone.$"
 
 PalletTown_ProfessorOaksLab_EventScript_Pokedex_Text_0:
-# 114 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 116 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "It's a pair of high tech Pokedexes!\p"
 	.string "You should wait until the Professor\n"
 	.string "comes back to get one.$"
 
 PalletTown_ProfessorOaksLab_EventScript_LeftSign_Text_0:
-# 123 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 125 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "The Tohjo Annual Gym Challenge.\p"
 	.string "Sponsered by Professor Samuel Oak,\n"
 	.string "Professor Benjamin Elm, and Gym\l"
 	.string "Leader Giovanni.$"
 
 PalletTown_ProfessorOaksLab_EventScript_RightSign_Text_0:
-# 133 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 135 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Watch for Team Rocket!\p"
 	.string "Report any suspicious activity\n"
 	.string "to your local ranger guild or\l"
 	.string "authority figure, like Gym Leader.$"
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCase_Text_0:
-# 150 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 152 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "This case holds some Pokeballs.\p"
 	.string "You shouldn't touch them until\n"
 	.string "Professor Oak is here.$"
 
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_0:
-# 178 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 180 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Gramps!\n"
 	.string "I'm fed up with waiting!$"
 
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_1:
-# 182 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 184 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "OAK: {RIVAL}?\n"
 	.string "Let me think…\p"
 	.string "Oh, that's right, I told you to\n"
@@ -1167,84 +1171,84 @@ PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_1:
 	.string "Go on, {PLAYER}, choose!$"
 
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_2:
-# 204 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 206 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Hey! Gramps! No fair!\n"
 	.string "What about me?$"
 
 PalletTown_ProfessorOaksLab_ChooseStarterScene_Text_3:
-# 206 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 208 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "OAK: Be patient, {RIVAL}.\p"
 	.string "{PLAYER} has waited as long as\n"
 	.string "you have. Have some generosity.$"
 
 PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger_Text_0:
-# 217 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 219 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Wait, {PLAYER}, don't leave yet!\p"
 	.string "You still need to pick your Pokemon!$"
 
 PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter_Text_0:
-# 231 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 233 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "The other Pokeballs are\n"
 	.string "inside the case.\p"
 	.string "No need to be greedy!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Text_0:
-# 263 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 265 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Finally!\p"
 	.string "I'll take this one!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalCharmander_Text_0:
-# 287 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 289 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL} obtained a Charmander!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur_Text_0:
-# 294 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 296 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL} obtained a Bulbasaur!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle_Text_0:
-# 301 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 303 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL} obtained a Squirtle!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0:
-# 316 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 318 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Hey! Where are you going?!\p"
 	.string "I need to test my new Pokemon!\p"
 	.string "$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1:
-# 323 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 325 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: {RIVAL}, you'll have your\n"
 	.string "chance\n"
 	.string "to battle soon, so-$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2:
-# 335 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 337 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Wait, {RIVAL}, what are you-?$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleCharmander_Text_0:
-# 456 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 458 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: NO! You weren't supposed to\n"
 	.string "win!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory_Text_0:
-# 501 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 503 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Hah! I knew I would beat\n"
 	.string "you!\p"
 	.string "This Pokemon was the perfect choice!$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalDefeat_Text_0:
-# 511 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 513 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: That's not fair!\p"
 	.string "You obviously chose the better Pok-\n"
 	.string "emon, you cheater!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_0:
-# 526 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 528 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: BOTH OF YOU, GET\n"
 	.string "OVER HERE, NOW!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_1:
-# 550 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 552 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: That was incredibly\n"
 	.string "immature of you, {RIVAL}.\p"
 	.string "There is always a time and\n"
@@ -1254,43 +1258,43 @@ PalletTown_ProfessorOaksLab_OakPokedex_Text_1:
 	.string "don't make me regret it.$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_2:
-# 563 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 565 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Do you understand, {RIVAL}?$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_3:
-# 569 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 571 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Crystal clear, gramps.$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_4:
-# 571 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 573 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Good!\p"
 	.string "Now, before I was interrupted...\p"
 	.string "Wait, what was I going to do?\p"
 	.string "...Oh yes!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_5:
-# 592 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 594 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Here, {PLAYER}, a Pokedex and\n"
 	.string "Pokeballs!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_6:
-# 594 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 596 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{PLAYER} obtained a Pokedex!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_7:
-# 598 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 600 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{PLAYER} obtained Poke Balls!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_8:
-# 603 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 605 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oh, your Bag is full!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_9:
-# 613 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 615 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: And for you too, {RIVAL}!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_10:
-# 620 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 622 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Now, since you both signed up\n"
 	.string "for the Gym challenge, your first\l"
 	.string "gym shall be in Pewter City.\p"
@@ -1300,14 +1304,14 @@ PalletTown_ProfessorOaksLab_OakPokedex_Text_10:
 	.string "at the city.$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_11:
-# 629 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 631 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Kids, your journey will not\n"
 	.string "be easy.\p"
 	.string "But keep your determination,\n"
 	.string "and always treat your Poke-$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_12:
-# 638 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 640 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Yeah, yeah, save the\n"
 	.string "mushy stuff, gramps!\p"
 	.string "I'll prove that I'm the\n"
@@ -1315,7 +1319,7 @@ PalletTown_ProfessorOaksLab_OakPokedex_Text_12:
 	.string "No, in all of Tohjo!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_13:
-# 652 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 654 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: Watch, {PLAYER}, I'll always\n"
 	.string "be\n"
 	.string "one step ahead of you!\p"
@@ -1323,7 +1327,7 @@ PalletTown_ProfessorOaksLab_OakPokedex_Text_13:
 	.string "guarantee! Just watch!$"
 
 PalletTown_ProfessorOaksLab_OakPokedex_Text_14:
-# 670 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 672 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Ugh, that boy...\p"
 	.string "Well, {PLAYER}, I wish you luck!\p"
 	.string "Oh yes, you might want to talk to\n"
@@ -1331,9 +1335,9 @@ PalletTown_ProfessorOaksLab_OakPokedex_Text_14:
 	.string "It would be a nice gesture after all.$"
 
 PalletTown_ProfessorOaksLab_EventScript_ProfOak_Text_0:
-# 683 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 685 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: Temperorary lines.$"
 
 Text_RivalVictory::
-# 520 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 522 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "{RIVAL}: NO! You weren't supposed to win!$"
