@@ -596,6 +596,8 @@ u32 BirchCase_GiveMonParameterized(u16 species, u8 level, u16 item, u8 ball, u8 
     //    CreateMonWithGenderNatureLetter(&mon, species, level, 32, gender, nature, 0);
     //else
         CreateMon(&mon, species, level, personality, OTID_STRUCT_PLAYER_ID);
+        GiveMonInitialMoveset(&mon);
+        CalculateMonStats(&mon);
 
 #ifdef POKEMON_EXPANSION // the Expansion shiny code doesn't work in vanilla
     // shininess

@@ -501,6 +501,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory{
     msgbox(format("{RIVAL}: Hah! I knew I would beat you!\p"
                     "This Pokemon was the perfect choice!"))
     closemessage
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4)
     goto(PalletTown_ProfessorOaksLab_OakPokedex)
     end
 }
@@ -511,6 +512,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalDefeat{
                     "You obviously chose the better Pok-\n"
                     "emon, you cheater!"))
     closemessage
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 4)
     goto(PalletTown_ProfessorOaksLab_OakPokedex)
     end
 }
