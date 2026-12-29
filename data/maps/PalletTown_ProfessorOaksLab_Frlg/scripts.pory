@@ -252,6 +252,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
     waitmovement(0)
     msgbox(format("{RIVAL}: Finally!\p"
                 "I'll take this one!"))
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3)
     switch (var(VAR_STARTER_MON))
     {
         case 0:
@@ -267,7 +268,6 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
         case 8:
             goto(PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle)
     }
-    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3)
     releaseall
     end
 }
@@ -309,15 +309,17 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
-        face_down
-    ))
+    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
         walk_down * 2
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        face_down
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))
@@ -357,15 +359,17 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
-        face_down
-    ))
+    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_left * 3
+        walk_left * 2
         walk_down * 2
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        face_down
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))
@@ -404,15 +408,17 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
-        face_down
-    ))
+    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
                     "to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_left * 4
+        walk_left * 2
         walk_down * 2
+    ))
+    waitmovement(0)
+    applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
+        face_down
     ))
     waitmovement(0)
     msgbox(format("Oak: Wait, {RIVAL}, what are you-?"))

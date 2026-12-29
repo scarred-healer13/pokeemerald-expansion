@@ -264,44 +264,44 @@ PalletTown_ProfessorOaksLab_EventScript_RivalStarter::
 # 253 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	msgbox PalletTown_ProfessorOaksLab_EventScript_RivalStarter_Text_0
 # 255 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3
+# 256 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	switch VAR_STARTER_MON
-# 257 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
 # 258 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
+	case 0, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
 # 259 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 3, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
+# 260 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 6, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3
-# 261 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
 # 262 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
+	case 1, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
 # 263 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 4, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
+# 264 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 7, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4
-# 265 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
 # 266 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
+	case 2, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
 # 267 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	case 5, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
+# 268 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	case 8, PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1:
-# 270 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3
 # 271 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	releaseall
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_3:
-# 260 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 261 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalCharmander
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_4:
-# 264 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 265 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalBulbasaur
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
 PalletTown_ProfessorOaksLab_EventScript_RivalStarter_5:
-# 268 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+# 269 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle
 	goto PalletTown_ProfessorOaksLab_EventScript_RivalStarter_1
 
