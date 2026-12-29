@@ -18,7 +18,16 @@ script PalletTown_ProfessorOaksLab_OnTransition {
 script PalletTown_ProfessorOaksLab_EventScript_Rival{
     lock
     faceplayer
-    msgbox(format("Oh, it's just you.\p"
+    if (flag(FLAG_SYS_POKEMON_GET))
+    {
+        msgbox(format("{RIVAL}: Yeah, I chose a Pokemon\n"
+                    "that's stronger than yours.\p"
+                    "What are you gonna do about it?\p"
+                    "Yeah, that's what I thought!"))
+    }
+    else
+    {
+        msgbox(format("{RIVAL}: Oh, it's just you.\p"
                 "I don't know where my\n"
                 "grandpa is.\p"
                 "If you used your eyes, you\n"
@@ -27,6 +36,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Rival{
                 "I won't wait forever.\p"
                 "Huh? Why don't I look?\p"
                 "I'm not his caretaker!"))
+    }
     release
     end
 }
@@ -491,7 +501,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleVictory{
     msgbox(format("{RIVAL}: Hah! I knew I would beat you!\p"
                     "This Pokemon was the perfect choice!"))
     closemessage
-    release
+    goto(PalletTown_ProfessorOaksLab_OakPokedex)
     end
 }
 
@@ -501,7 +511,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalDefeat{
                     "You obviously chose the better Pok-\n"
                     "emon, you cheater!"))
     closemessage
-    release
+    goto(PalletTown_ProfessorOaksLab_OakPokedex)
     end
 }
 
