@@ -17,6 +17,7 @@ script PalletTown_ProfessorOaksLab_OnTransition {
 
 script PalletTown_ProfessorOaksLab_EventScript_Rival{
     lock
+    faceplayer
     msgbox(format("Oh, it's just you.\p"
                 "I don't know where my\n"
                 "grandpa is.\p"
@@ -32,6 +33,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Rival{
 
 script PalletTown_ProfessorOaksLab_EventScript_Aide1{
     lock
+    faceplayer
     msgbox(format("Well hi there {PLAYER}!\p"
                     "Our studying on types\n"
                     "has been improved!\p"
@@ -50,6 +52,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Aide1{
 
 script PalletTown_ProfessorOaksLab_EventScript_Aide2{
     lock
+    faceplayer
     msgbox(format("Good afternoon {PLAYER}.\p"
                     "Have you read up on the\n"
                     "new info on some moves?\p"
@@ -66,6 +69,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Aide2{
 
 script PalletTown_ProfessorOaksLab_EventScript_Aide3{
     lock
+    faceplayer
     msgbox(format("Oh, {PLAYER}!\p"
                     "I just heard about how\n"
                     "some abilities had new effects!\p"
@@ -80,6 +84,7 @@ script PalletTown_ProfessorOaksLab_EventScript_Aide3{
 
 script PalletTown_ProfessorOaksLab_EventScript_Eevee{
     lock
+    faceplayer
     msgbox(format("Eevee: Vii vi viiii!"))
     release
     end
@@ -119,6 +124,23 @@ script PalletTown_ProfessorOaksLab_EventScript_RightSign{
                 "Report any suspicious activity\n"
                 "to your local ranger guild or\l"
                 "authority figure, like Gym Leader."))
+    release
+    end
+}
+
+script PalletTown_ProfessorOaksLab_EventScript_BirchCase{
+    lock
+    if (var(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB) == 2)
+        {
+            goto(PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter)
+        }
+    else
+        {
+            lock
+            msgbox(format("This case holds some Pokeballs.\p"
+                        "You shouldn't touch them until\n"
+                        "Professor Oak is here."))
+        }
     release
     end
 }
@@ -174,6 +196,7 @@ script PalletTown_ProfessorOaksLab_ChooseStarterScene {
     msgbox(format("OAK: Be patient, {RIVAL}.\p"
                   "{PLAYER} has waited as long as\n"
                   "you have. Have some generosity."))
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 2)
     releaseall
     end
 }
@@ -192,7 +215,7 @@ script PalletTown_ProfessorOaksLab_EventScript_LeaveStarterSceneTrigger{
     end
 }
 
-script PalletTown_ProfessorOaksLab_EventScript_BirchCase{
+script PalletTown_ProfessorOaksLab_EventScript_BirchCaseStarter{
     if (flag(FLAG_SYS_POKEMON_GET))
     {
         msgbox(format("The other Pokeballs are\n"
@@ -205,6 +228,7 @@ script PalletTown_ProfessorOaksLab_EventScript_BirchCase{
         callnative(StartNewPokeballCaseUI)
         waitstate
         setflag(FLAG_SYS_POKEMON_GET)
+        goto(PalletTown_ProfessorOaksLab_EventScript_RivalStarter)
     }
     end 
 }
@@ -243,6 +267,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalStarter{
         case 8:
             goto(PalletTown_ProfessorOaksLab_EventScript_RivalSquirtle)
     }
+    setvar(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3)
     releaseall
     end
 }
@@ -636,6 +661,7 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
 
 script PalletTown_ProfessorOaksLab_EventScript_ProfOak{
     lock
+    faceplayer
     msgbox(format("Oak: Temperorary lines."))
     closemessage
     release
