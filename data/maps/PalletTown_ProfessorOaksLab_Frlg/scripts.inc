@@ -1218,8 +1218,7 @@ PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_0:
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_1:
 # 325 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	.string "Oak: {RIVAL}, you'll have your\n"
-	.string "chance\n"
-	.string "to battle soon, so-$"
+	.string "chance to battle soon, so-$"
 
 PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight_Text_2:
 # 337 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
