@@ -321,10 +321,10 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your\n"
                     "chance to battle soon, so-"))
     closemessage
+    waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
         walk_down * 2
@@ -371,10 +371,10 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your\n"
                     "chance to battle soon, so-"))
     closemessage
+    waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
         walk_down * 2
@@ -420,10 +420,10 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         face_right
     ))
-    waitmovement(0)
     msgbox(format("Oak: {RIVAL}, you'll have your\n"
                     "chance to battle soon, so-"))
     closemessage
+    waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
         walk_down * 2
@@ -539,16 +539,43 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
         emote_exclamation_mark
     ))
     waitmovement(0)
-    applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_left
-        walk_up * 3
-        face_up
-    ))
-    waitmovement(0)
-    applymovement(LOCALID_PLAYER, moves(
-        walk_up * 4
-    ))
-    waitmovement(0)
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    switch (var(VAR_TEMP_0))
+    {
+    case 5:
+        applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+            walk_up * 3
+            face_up
+        ))
+        applymovement(LOCALID_PLAYER, moves(
+            walk_up * 3
+            walk_right
+            walk_up
+        ))
+        waitmovement(0)
+    case 6:
+        applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+            walk_left
+            walk_up * 3
+            face_up
+        ))
+        applymovement(LOCALID_PLAYER, moves(
+            walk_up * 4
+        ))
+        waitmovement(0)
+    case 7:
+        applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
+            walk_left
+            walk_up * 3
+            walk_left
+            face_up
+        ))
+        applymovement(LOCALID_PLAYER, moves(
+            walk_left
+            walk_up * 4
+        ))
+        waitmovement(0)
+    }
     msgbox(format("Oak: That was incredibly\n"
                 "immature of you, {RIVAL}.\p"
                 "There is always a time and\n"
