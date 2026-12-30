@@ -540,8 +540,8 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
     ))
     waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_up * 3
         walk_left
+        walk_up * 3
         face_up
     ))
     waitmovement(0)
