@@ -322,8 +322,8 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerRight{
         face_right
     ))
     waitmovement(0)
-    msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
-                    "to battle soon, so-"))
+    msgbox(format("Oak: {RIVAL}, you'll have your\n"
+                    "chance to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
@@ -372,8 +372,8 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
         face_right
     ))
     waitmovement(0)
-    msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
-                    "to battle soon, so-"))
+    msgbox(format("Oak: {RIVAL}, you'll have your\n"
+                    "chance to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
@@ -421,8 +421,8 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
         face_right
     ))
     waitmovement(0)
-    msgbox(format("Oak: {RIVAL}, you'll have your chance\n"
-                    "to battle soon, so-"))
+    msgbox(format("Oak: {RIVAL}, you'll have your\n"
+                    "chance to battle soon, so-"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_left * 2
