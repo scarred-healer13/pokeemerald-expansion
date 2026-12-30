@@ -963,13 +963,13 @@ PalletTown_ProfessorOaksLab_OakPokedex_Movement_0:
 # 542 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 PalletTown_ProfessorOaksLab_OakPokedex_Movement_1:
 # 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
-# 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_up
-# 543 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_left
+# 544 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	walk_up
 # 544 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
-	walk_left
+	walk_up
+# 544 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
+	walk_up
 # 545 "data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.pory"
 	face_up
 	step_end
