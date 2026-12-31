@@ -376,7 +376,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerMid{
     closemessage
     waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_left * 2
+        walk_left * 3
         walk_down * 2
     ))
     waitmovement(0)
@@ -425,7 +425,7 @@ script PalletTown_ProfessorOaksLab_EventScript_RivalBattleTriggerLeft{
     closemessage
     waitmovement(0)
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
-        walk_left * 2
+        walk_left * 4
         walk_down * 2
     ))
     waitmovement(0)
@@ -608,11 +608,15 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
         face_up
     ))
     waitmovement(0)
+    removeobject(LOCALID_POKEDEX_2)
+    delay(30)
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         walk_left
         face_up
     ))
     waitmovement(0)
+    removeobject(LOCALID_POKEDEX_1)
+    delay(30)
     applymovement(LOCALID_OAKS_LAB_PROF_OAK, moves(
         walk_right * 2
         walk_down
@@ -678,10 +682,10 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
         face_left
     ))
     waitmovement(0)
-    msgbox(format("{RIVAL}: Watch, {PLAYER}, I'll always be\n"
-                "one step ahead of you!\p"
-                "Next time we meet, victory will be a\n"
-                "guarantee! Just watch!"))
+    msgbox(format("{RIVAL}: Watch, {PLAYER}, I'll\n"
+                "always be one step ahead of you!\p"
+                "Next time we meet, I'll send you\n"
+                "home packing! Just watch!"))
     closemessage
     applymovement(LOCALID_OAKS_LAB_RIVAL, moves(
         walk_down * 6
@@ -689,8 +693,8 @@ script PalletTown_ProfessorOaksLab_OakPokedex{
     applymovement(LOCALID_PLAYER, moves(
         face_down
     ))
-    waitmovement(0)
-    setflag(FLAG_HIDE_RIVAL_IN_LAB)
+    waitmovement(LOCALID_OAKS_LAB_RIVAL)
+    removeobject(LOCALID_OAKS_LAB_RIVAL)
     delay(30)
     applymovement(LOCALID_PLAYER, moves(
         face_up
